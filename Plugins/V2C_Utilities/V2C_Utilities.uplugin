@@ -1,0 +1,24 @@
+{
+	"FileVersion": 3,
+	"Version": 1,
+	"VersionName": "1.0",
+	"FriendlyName": "V2C_Utilities",
+	"Description": "",
+	"Category": "Other",
+	"CreatedBy": "V2C",
+	"CreatedByURL": "",
+	"DocsURL": "",
+	"MarketplaceURL": "",
+	"SupportURL": "",
+	"CanContainContent": true,
+	"IsBetaVersion": true,
+	"Installed": true,
+	"Modules": 
+	[
+		{
+			"Name": "V2C_Utilities",
+			"Type": "Runtime",
+			"LoadingPhase": "Default"
+		}
+	]
+}

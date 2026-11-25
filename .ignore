@@ -1,0 +1,15 @@
+/.git
+/.vscode
+/Content
+/DerivedDataCache
+/Intermediate
+/Samples
+/Saved
+/Plugins/Drone/Content
+/Plugins/DTrackPlugin/Intermediate
+/Plugins/ProjectAirSim/Content
+/Plugins/ProjectAirSim/Intermediate
+/Plugins/ProjectAirSim/SimLibs
+/Plugins/Rover/Content
+/Plugins/V2C_Utilities/Content
+/Plugins/V2C_Utilities/Intermediate
